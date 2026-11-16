@@ -16,7 +16,24 @@ const faqs = [
   },
   {
     q: "Is there parking at the venue?",
-    a: "Yes — Botanica + Co Bamboo Hills has on-site parking available and have ensured us that all guests traveling by car would have a spot available for them.",
+    a: (
+      <>
+        Yes — Botanica + Co Bamboo Hills has on-site parking available and have
+        ensured us that all guests traveling by car would have a spot available
+        for them. On weekdays, parking is free, so there should not be a charge
+        applied, however the nominal rate is 5RM for the first 5 hours and 2RM
+        for each additional hour after this. For additional information see{" "}
+        <a
+          href="https://bamboohillskl.com/events/new-weekend-carpark-rates-2025"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline decoration-hibiscus decoration-2 underline-offset-2 transition hover:text-hibiscus break-all"
+        >
+          https://bamboohillskl.com/events/new-weekend-carpark-rates-2025
+        </a>
+        .
+      </>
+    ),
   },
   {
     q: "Can I bring a plus one?",
