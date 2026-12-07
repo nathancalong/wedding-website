@@ -1,8 +1,6 @@
-import { useEffect, useRef } from "react";
-import L from "leaflet";
-import "leaflet/dist/leaflet.css";
+import { VenueMap, type Venue } from "@/components/VenueMap";
 import siteMap from "@/assets/bamboo-hills-map.webp";
-const venue = {
+const venue: Venue = {
   name: "Botanica + Co Bamboo Hills",
   address:
     "P-09, Taman Bukit Bambu, Off Lebuhraya Duta - Ulu Kelang, Taman Bamboo, 51200 Kuala Lumpur",
@@ -11,31 +9,6 @@ const venue = {
 };
 
 export function WeddingInfo() {
-  const mapRef = useRef<HTMLDivElement>(null);
-  const mapInstance = useRef<L.Map | null>(null);
-
-  useEffect(() => {
-    if (!mapRef.current || mapInstance.current) return;
-
-    const map = L.map(mapRef.current).setView([venue.lat, venue.lng], 15);
-    mapInstance.current = map;
-
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution:
-        '&copy; <a href="https://openstreetmap.org">OpenStreetMap</a>',
-    }).addTo(map);
-
-    const marker = L.marker([venue.lat, venue.lng]).addTo(map);
-    marker
-      .bindPopup(`<strong>${venue.name}</strong><br>${venue.address}`)
-      .openPopup();
-
-    return () => {
-      map.remove();
-      mapInstance.current = null;
-    };
-  }, []);
-
   return (
     <section id="info" className="py-12 md:py-16">
       <div className="mx-auto max-w-3xl px-6">
@@ -57,20 +30,7 @@ export function WeddingInfo() {
             <h2 className="font-display text-2xl text-foreground"></h2>
           </div>
 
-          <div className="relative mb-6">
-            <div
-              ref={mapRef}
-              className="h-[400px] w-full rounded-lg border border-border"
-            />
-            <a
-              href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(venue.address)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="absolute bottom-0 right-0 z-[1000] rounded-br-lg rounded-tl-lg bg-hibiscus px-5 py-2.5 font-body text-sm tracking-[0.2em] uppercase text-white transition hover:brightness-110"
-            >
-              Get Directions
-            </a>
-          </div>
+          <VenueMap venue={venue} />
 
           <div className="mt-10 space-y-6">
             <div>

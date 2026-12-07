@@ -140,7 +140,7 @@ function RsvpForm({ eventType }: RsvpFormProps) {
         </div>
         <p className="mt-4 text-md max-[400px]:text-sm text-muted-foreground font-muted-foreground">
           {eventType === "pre-wedding"
-            ? "24 March 2027 · Location TBD · Kuala Lumpur"
+            ? "24 March 2027 · Sungai Penchala · Kuala Lumpur"
             : "26 March 2027 · Botanica + Co · Kuala Lumpur"}
         </p>
       </div>
