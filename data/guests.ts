@@ -43,7 +43,7 @@ export const guestGroups: string[] = [
   "Nantha Kumar",
   "Ithayamalar Selvarajah, Leveneya Laxmi, Sanjay, Eagavalli",
   "Vatsala Selvarajah, Kishore, Nirmall, Pavitra",
-  "Thanamala Selvarajah, Vishalini, Eswaran, Dhinesh, Agila",
+  "Thanamala Selvarajah, Vishalini, Eswaran, Dhinesh, Agila, Thiviya",
   "Jennifer Karen Pereira",
   "J Santhakumari",
   "Sheela Selvarajah, Mavind, Dashani, Aayden",
