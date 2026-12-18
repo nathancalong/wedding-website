@@ -41,7 +41,7 @@ export const guestGroups: string[] = [
   "Trissha Varman, Danesha Varman, Pushpa Leela, Varman Ramachandran",
   "Suguna Veloo, Robert Maier",
   "Nantha Kumar",
-  "Ithayamalar Selvarajah, Leveneya Laxmi, Sanjay, Eagavalli",
+  "Ithayamalar Selvarajah, Leveneya Laxmi, Sanjay, Eagavalli, Anita",
   "Vatsala Selvarajah, Kishore, Nirmall, Pavitra",
   "Thanamala Selvarajah, Vishalini, Eswaran, Dhinesh, Agila, Thiviya",
   "Jennifer Karen Pereira",
@@ -53,4 +53,11 @@ export const guestGroups: string[] = [
   "Manoj, Vino, Thein, Tavisa",
   "Pheba, Adrian",
   "Mala, Ramesh, Rumita",
+  "Dharma, Priya Dharma, Anjalli Dharma, Sonali Dharma, Barath Dharma",
+  "Melvin Mahendran, Rachel Easaw",
+  "Mr Sarveswaran, Usha Sarveswaran",
+  "Judith, Meena, Bhanu",
+  "Audrey Pereira, Joe Thomas",
+  "Nanda Kumar",
+  "Shela Nagamuthu, ⁠Kumutham, ⁠Lawrence"
 ];
